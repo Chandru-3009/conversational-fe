@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "dev-jetrix"
+  },
+  "targets": {
+    "dev-jetrix": {
+      "hosting": {
+        "nutrina-dev": [
+          "nutrina-dev"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
